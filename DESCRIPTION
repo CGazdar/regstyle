@@ -1,0 +1,29 @@
+Package: regstyle
+Title: Styled Regression Tables for the Console and LaTeX
+Authors@R: 
+    person(Cyrus Gazdar, cyrusgazdar@outlook.com)
+Description: Make regression tables from one or more fitted models in a few
+    preset styles (default, APA, economics, minimal), or your own. Print them
+    as plain text in the R console, or get LaTeX code to paste into a paper.
+    Works with lm(), glm(), fixest models such as feols(), and coxph(),
+    with robust and clustered standard errors, odds ratios, custom rows,
+    and text, LaTeX, HTML and Markdown output.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: 
+    R (>= 4.1.0)
+Imports: 
+    datasets,
+    stats,
+    utils
+Suggests: 
+    broom,
+    fixest,
+    sandwich,
+    survival,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
+URL: https://github.com/CGazdar/Regstyle-R-Package.git
+BugReports: https://github.com/CGazdar/Regstyle-R-Package.git
