@@ -1,17 +1,3 @@
-# Turn a regtable into the cells of a table. The text, LaTeX, HTML and
-# Markdown output are all drawn from this, so the content is always the same;
-# only the drawing differs.
-#
-# Returns a list with:
-#   headers  list of header rows. Each has a `label` (first column) and
-#            vectors `text`, `from`, `to`: each text spans columns from..to,
-#            and the spans tile columns 2..ncol. `rule = TRUE` draws a line
-#            under the spans.
-#   body     matrix of coefficient rows; first column holds the labels
-#   gof      matrix of extra rows (fixed effects, added rows, fit
-#            statistics), or NULL
-#   notes    character vector of notes
-#   ncol     number of columns;  k  number of models;  m  columns per model
 build_table <- function(x, format = c("text", "latex", "html", "markdown"),
                         escape = TRUE) {
   format <- match.arg(format)
